@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 2ef317c741b609c4dad5317313af9eca
+labels:
+- lowpoly
+- low-poly
+- car
+timeCreated: 1468770452
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 67288
+  packageName: Low Poly Road Pack
+  packageVersion: 1.3
+  assetPath: Assets/BrokenVector/LowPolyRoadPack/Prefabs/Car 2.prefab
+  uploadId: 253916
