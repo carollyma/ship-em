@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 
-public class GerenciadorEntregas : MonoBehaviour
+public class GerenciadorRotasCelular : MonoBehaviour
 {
     [Header("LISTA DE ENTREGAS")]
     public List<DadosEntrega> entregas = new List<DadosEntrega>();

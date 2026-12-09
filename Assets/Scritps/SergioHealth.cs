@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
@@ -19,8 +20,6 @@ public class SergioHealth : MonoBehaviour
     [Header("Eventos")]
     public UnityEvent aoMorrer;
 
-    private SergioMovement sergioMovement;
-
     // Propriedades públicas
     public float VidaAtual => vidaAtual;
     public float VidaMaxima => vidaMaxima;
@@ -28,26 +27,11 @@ public class SergioHealth : MonoBehaviour
 
     void Start()
     {
-        sergioMovement = GetComponent<SergioMovement>();
-
         vidaAtual = Mathf.Clamp(vidaAtual, 0f, vidaMaxima);
+
         estaVivo = vidaAtual > 0f;
 
         AtualizarHUD();
-    }
-
-    // RECEBER ATROPELAMENTO (DANO + EMPURRÃO)
-    public void ReceberAtropelamento(float quantidade, Vector3 impulsoEmpurrao)
-    {
-        if (!estaVivo || quantidade <= 0f)
-            return;
-
-        ReceberDano(quantidade);
-
-        if (estaVivo && sergioMovement != null)
-        {
-            sergioMovement.AplicarEmpurrao(impulsoEmpurrao);
-        }
     }
 
     // RECEBER DANO
@@ -57,6 +41,7 @@ public class SergioHealth : MonoBehaviour
             return;
 
         vidaAtual -= quantidade;
+
         vidaAtual = Mathf.Clamp(vidaAtual, 0f, vidaMaxima);
 
         AtualizarHUD();
@@ -76,6 +61,7 @@ public class SergioHealth : MonoBehaviour
             return;
 
         vidaAtual += quantidade;
+
         vidaAtual = Mathf.Clamp(vidaAtual, 0f, vidaMaxima);
 
         AtualizarHUD();
@@ -107,6 +93,7 @@ public class SergioHealth : MonoBehaviour
             return;
 
         estaVivo = false;
+
         vidaAtual = 0f;
 
         AtualizarHUD();

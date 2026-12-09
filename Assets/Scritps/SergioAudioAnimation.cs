@@ -10,6 +10,9 @@ public class SergioAudioAnimation : MonoBehaviour
     public AudioClip walkingStep;
     public AudioClip runningStep;
 
+    [Header("Som do Pulo")]
+    public AudioClip jumpSound;
+
     [Header("Controle da Animação")]
     public Animator animator;
 
@@ -18,19 +21,6 @@ public class SergioAudioAnimation : MonoBehaviour
         if (animator == null)
         {
             animator = GetComponentInChildren<Animator>();
-        }
-    }
-
-    private void Update()
-    {
-        if (animator == null || effectsSource == null)
-            return;
-
-        float velocidade = animator.GetFloat("Speed");
-
-        if (velocidade <= 0.1f && effectsSource.isPlaying)
-        {
-            effectsSource.Stop();
         }
     }
 
@@ -54,5 +44,20 @@ public class SergioAudioAnimation : MonoBehaviour
         {
             effectsSource.PlayOneShot(runningStep);
         }
+    }
+
+    public void PlayJumpSound()
+    {
+        Debug.Log("EVENTO DE PULO EXECUTADO!");
+
+        if (effectsSource == null || jumpSound == null)
+        {
+            Debug.LogWarning("AudioSource ou Jump Sound não atribuído!");
+            return;
+        }
+
+        effectsSource.PlayOneShot(jumpSound);
+
+        Debug.Log("SOM DO PULO ENVIADO PARA REPRODUÇÃO!");
     }
 }

@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class SergioAnimation : MonoBehaviour
 {
@@ -15,6 +16,7 @@ public class SergioAnimation : MonoBehaviour
     public float tempoEntreSocos = 0.5f;
 
     [Header("Estado")]
+    public bool bloqueadoPorInteracao = false;
     private bool isDead = false;
     private float proximoSoco = 0f;
 
@@ -23,11 +25,18 @@ public class SergioAnimation : MonoBehaviour
         if (animator == null || isDead)
             return;
 
-        // Mantém o parâmetro Speed do Animator sincronizado com a variável speed
         animator.SetFloat("Speed", speed);
 
-        // Dispara o soco ao clicar com o botão esquerdo do mouse ou tecla F
-        if ((Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.F)) && Time.time >= proximoSoco)
+        // Não ataca se estiver empurrando carrinho ou organizando o inventário 2D
+        if (bloqueadoPorInteracao)
+            return;
+        if (InventarioUIController.Instancia != null && InventarioUIController.Instancia.EstaAberto)
+            return;
+
+        bool apertouSoco = (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame) ||
+                           (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame);
+
+        if (apertouSoco && Time.time >= proximoSoco)
         {
             proximoSoco = Time.time + tempoEntreSocos;
             PlayAttack();

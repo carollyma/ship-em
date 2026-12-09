@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &654152204299160472
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1073460213264617023}
+  - component: {fileID: 5550047719537978957}
+  - component: {fileID: 8850401954457210428}
+  m_Layer: 0
+  m_Name: GerenciadorMapa
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1073460213264617023
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 654152204299160472}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2631.419, y: 16.26899, z: 35.06697}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5550047719537978957
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 654152204299160472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 328aca2365afc6842afb11aae04b3834, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GerenciadorEntregas1
+  pontosFixos:
+  - idPonto: Ponto_1
+    nomeRua: Rua das Flores, 125
+    nomeCliente: Marcos
+    posicaoNoMapaUI: {fileID: 0}
+  - idPonto: Ponto_2
+    nomeRua: Avenida Central, 450
+    nomeCliente: Roberto
+    posicaoNoMapaUI: {fileID: 0}
+  - idPonto: Ponto_3
+    nomeRua: Rua do Mercado, 78
+    nomeCliente: Ana
+    posicaoNoMapaUI: {fileID: 0}
+  - idPonto: Ponto_4
+    nomeRua: Avenida Brasil, 890
+    nomeCliente: Lucas
+    posicaoNoMapaUI: {fileID: 0}
+  presetsDisponiveis:
+  - {fileID: 11400000, guid: 6e432f49b7c1b154b8bfc62c23e7c3c7, type: 2}
+  - {fileID: 11400000, guid: e727df8a42afde8458b8e74124db1a39, type: 2}
+  - {fileID: 11400000, guid: fb14dfb4192e6c448a48cd3653e2ec21, type: 2}
+  prefabPontoAmarelo: {fileID: 2160514390988904220, guid: 0dc7e4eb249098247a5664e00ea3f4d9, type: 3}
+  containerPontosMapa: {fileID: 0}
+  containerListaCelular: {fileID: 0}
+  prefabItemCelular: {fileID: 4328854031526031016, guid: 2ca0058fac8d5d7489e4abb17425b49d, type: 3}
+  painelTooltip: {fileID: 0}
+  textoTooltip: {fileID: 0}
+--- !u!114 &8850401954457210428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 654152204299160472}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0105943a63eb57a47aad5d909aa7ba4b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SincronizadorMiniMap
+  cameraMiniMap: {fileID: 0}
+  rectMiniMap: {fileID: 0}
+  pontos:
+  - pontoMundo3D: {fileID: 0}
+    pontoMapaUI: {fileID: 0}
+  - pontoMundo3D: {fileID: 0}
+    pontoMapaUI: {fileID: 0}
+  - pontoMundo3D: {fileID: 0}
+    pontoMapaUI: {fileID: 0}
+  - pontoMundo3D: {fileID: 0}
+    pontoMapaUI: {fileID: 0}

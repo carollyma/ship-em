@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 
 public class SorteadorPresets : MonoBehaviour
 {
@@ -34,4 +34,4 @@ public class SorteadorPresets : MonoBehaviour
             Debug.LogWarning("GerenciadorEntregas1 não encontrado na cena!");
         }
     }
-}
+}*/

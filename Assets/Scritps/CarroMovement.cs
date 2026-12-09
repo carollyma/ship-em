@@ -252,7 +252,7 @@ public class CarroMovement : MonoBehaviour
 
         Vector3 impulso = direcao * forcaEmpurrao + Vector3.up * impulsoVerticalEmpurrao;
 
-        sergioHealth.ReceberAtropelamento(danoAtropelamento, impulso);
+        /*sergioHealth.ReceberAtropelamento(danoAtropelamento, impulso);*/
     }
 
     private void OnDrawGizmosSelected()

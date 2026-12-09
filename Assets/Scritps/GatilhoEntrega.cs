@@ -1,4 +1,4 @@
-using UnityEngine;
+/*using UnityEngine;
 
 public class GatilhoEntrega : MonoBehaviour
 {
@@ -11,4 +11,4 @@ public class GatilhoEntrega : MonoBehaviour
             GerenciadorEntregas1.Instance.ConcluirEntrega(idPonto);
         }
     }
-}
+}*/

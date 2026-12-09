@@ -14,12 +14,12 @@ public class PontoAmareloUI : MonoBehaviour, IPointerEnterHandler, IPointerExitH
     {
         if (dadosEntrega != null)
         {
-            GerenciadorEntregas1.Instance.MostrarTooltip(dadosEntrega, eventData.position);
+            GerenciadorMapaRun.Instance.MostrarTooltip(dadosEntrega, eventData.position);
         }
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
-        GerenciadorEntregas1.Instance.EsconderTooltip();
+        GerenciadorMapaRun.Instance.EsconderTooltip();
     }
 }
