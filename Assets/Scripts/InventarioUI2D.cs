@@ -38,7 +38,7 @@ public class InventarioVeiculo2D : MonoBehaviour
     };
 
     [Header("Integração Física")]
-    public TrailerController trailerController;
+    /*public TrailerController trailerController;*/
 
     private ItemArmazenado2D[,] gradeLogica;
     public List<ItemArmazenado2D> ItensGuardados { get; private set; } = new List<ItemArmazenado2D>();
@@ -417,7 +417,7 @@ public class InventarioVeiculo2D : MonoBehaviour
             pesoTotal += item.dados.pesoUnitario * item.quantidadeAtual;
         }
 
-        if (trailerController != null)
-            trailerController.AtualizarPesoCarga(pesoTotal);
+        /*if (trailerController != null)
+            trailerController.AtualizarPesoCarga(pesoTotal);*/
     }
 }
