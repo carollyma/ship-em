@@ -52,7 +52,7 @@ ModelImporter:
     keepQuads: 0
     weldVertices: 1
     bakeAxisConversion: 0
-    preserveHierarchy: 0
+    preserveHierarchy: 1
     skinWeightsMode: 0
     maxBonesPerVertex: 4
     minBoneWeight: 0.001
@@ -83,8 +83,407 @@ ModelImporter:
   importAnimation: 1
   humanDescription:
     serializedVersion: 3
-    human: []
-    skeleton: []
+    human:
+    - boneName: BaseballCap:Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftHandIndex1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftHandIndex2
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:LeftHandIndex3
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightHandIndex1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightHandIndex2
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:RightHandIndex3
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: BaseballCap:Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: SergioConcluido(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:baseball_cap_seam_at_inner_edge2
+      parentName: SergioConcluido(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Hips
+      parentName: SergioConcluido(Clone)
+      position: {x: 0.0000000094611305, y: 0.009607168, z: -0.0000124736}
+      rotation: {x: 0.000000077727385, y: 0.0000002715265, z: -0.000010126664, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftUpLeg
+      parentName: BaseballCap:Hips
+      position: {x: -0.0010259899, y: -0.0004708801, z: -0.00002925579}
+      rotation: {x: 0.0000065189615, y: -0.009211995, z: 0.9999574, w: -0.000596247}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftLeg
+      parentName: BaseballCap:LeftUpLeg
+      position: {x: 2.8474998e-16, y: 0.004308295, z: -9.239302e-13}
+      rotation: {x: -0.00876807, y: 0.000014612924, z: -0.0011481753, w: 0.9999609}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftFoot
+      parentName: BaseballCap:LeftLeg
+      position: {x: 5.64436e-13, y: 0.0045110844, z: -5.451223e-13}
+      rotation: {x: 0.7176003, y: 0.007622196, z: -0.00907406, w: 0.6963544}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftToeBase
+      parentName: BaseballCap:LeftFoot
+      position: {x: -5.9331544e-13, y: 0.0002603482, z: 1.3640413e-13}
+      rotation: {x: 0.012605782, y: 0.0004082276, z: 0.032364517, w: 0.99939656}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftToe_End
+      parentName: BaseballCap:LeftToeBase
+      position: {x: -6.8707046e-13, y: 0.0002582161, z: 1.8832889e-13}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightUpLeg
+      parentName: BaseballCap:Hips
+      position: {x: 0.0010259899, y: -0.0004708801, z: -0.000013509796}
+      rotation: {x: -0.000008602883, y: -0.012630347, z: 0.99992007, w: 0.0005761122}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightLeg
+      parentName: BaseballCap:RightUpLeg
+      position: {x: 1.9729996e-15, y: 0.0043084733, z: -1.5228168e-12}
+      rotation: {x: -0.0038297358, y: -0.000010746841, z: 0.0011482451, w: 0.999992}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightFoot
+      parentName: BaseballCap:RightLeg
+      position: {x: -3.9224022e-13, y: 0.0045110453, z: -5.1332045e-13}
+      rotation: {x: 0.7168477, y: -0.0064208573, z: 0.007912753, w: 0.6971553}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightToeBase
+      parentName: BaseballCap:RightFoot
+      position: {x: -1.3399253e-13, y: 0.0003035456, z: 5.5897632e-14}
+      rotation: {x: 0.012371096, y: -0.0003848607, z: -0.031092063, w: 0.9994399}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightToe_End
+      parentName: BaseballCap:RightToeBase
+      position: {x: 9.670964e-13, y: 0.00025328784, z: 3.5675223e-13}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Spine
+      parentName: BaseballCap:Hips
+      position: {x: -0, y: 0.0008475013, z: -0.000027258468}
+      rotation: {x: -0.016075501, y: -0.00000043428412, z: 0.00001012099, w: 0.9998708}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Spine1
+      parentName: BaseballCap:Spine
+      position: {x: -0, y: 0.0009892631, z: 2.1453089e-12}
+      rotation: {x: 3.469447e-18, y: -6.4538625e-14, z: 6.803979e-13, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Spine2
+      parentName: BaseballCap:Spine1
+      position: {x: -0, y: 0.0011305861, z: -8.191769e-13}
+      rotation: {x: 3.469447e-18, y: 1.2621775e-29, z: 2.642684e-29, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Neck
+      parentName: BaseballCap:Spine2
+      position: {x: -0, y: 0.0012719091, z: 2.1953994e-13}
+      rotation: {x: 0.016075436, y: 4.7524406e-21, z: 7.6407445e-23, w: 0.9998708}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:Head
+      parentName: BaseballCap:Neck
+      position: {x: -0, y: 0.00061069033, z: 0.00007735257}
+      rotation: {x: 0, y: -0, z: -1.145486e-39, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:HeadTop_End
+      parentName: BaseballCap:Head
+      position: {x: -0, y: 0.004591348, z: 0.0005815593}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftShoulder
+      parentName: BaseballCap:Spine2
+      position: {x: -0.0006437316, y: 0.0010684528, z: -0.0000062107188}
+      rotation: {x: 0.565534, y: -0.42278028, z: 0.57089525, w: 0.41893524}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftArm
+      parentName: BaseballCap:LeftShoulder
+      position: {x: -7.553526e-13, y: 0.0013517173, z: 2.3607113e-11}
+      rotation: {x: -0.14734699, y: 0.0004247829, z: -0.004778655, w: 0.9890733}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftForeArm
+      parentName: BaseballCap:LeftArm
+      position: {x: -1.6369484e-13, y: 0.002025362, z: 3.6697373e-12}
+      rotation: {x: -0.0000003067473, y: 0.0000013587481, z: 0.000000057488855, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftHand
+      parentName: BaseballCap:LeftForeArm
+      position: {x: 2.9286746e-13, y: 0.0029213752, z: -4.464766e-13}
+      rotation: {x: -0.00000016490576, y: 0.00006419784, z: -0.00000040683423, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftHandIndex1
+      parentName: BaseballCap:LeftHand
+      position: {x: 1.0741541e-13, y: 0.00039926855, z: 2.9584157e-14}
+      rotation: {x: -0.000000115106616, y: 0.00008106736, z: -0.00000032589196, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftHandIndex2
+      parentName: BaseballCap:LeftHandIndex1
+      position: {x: -1.216085e-14, y: 0.00044092807, z: 2.4435842e-12}
+      rotation: {x: -0.019587418, y: 0.00000013495216, z: -0.050199285, w: 0.99854714}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftHandIndex3
+      parentName: BaseballCap:LeftHandIndex2
+      position: {x: -0.000060967828, y: 0.0006046331, z: 0.000023793971}
+      rotation: {x: 0.0015349828, y: 0.0014694365, z: -0.03341315, w: 0.9994394}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:LeftHandIndex4
+      parentName: BaseballCap:LeftHandIndex3
+      position: {x: -0.00004429033, y: 0.0002620538, z: 0.000009492483}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightShoulder
+      parentName: BaseballCap:Spine2
+      position: {x: 0.0006437316, y: 0.0010684743, z: -0.0000068762665}
+      rotation: {x: -0.56523097, y: -0.42300436, z: 0.5711809, w: -0.41872877}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightArm
+      parentName: BaseballCap:RightShoulder
+      position: {x: 7.991726e-13, y: 0.0013517173, z: 2.360563e-11}
+      rotation: {x: -0.147329, y: -0.0002966652, z: 0.0052811047, w: 0.98907346}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightForeArm
+      parentName: BaseballCap:RightArm
+      position: {x: -8.985624e-14, y: 0.002025366, z: -1.2325386e-12}
+      rotation: {x: -0.00000025157757, y: -0.00003378757, z: 0.00000016598305, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightHand
+      parentName: BaseballCap:RightForeArm
+      position: {x: -1.6020165e-14, y: 0.0029213708, z: -4.6458117e-14}
+      rotation: {x: 0.00000019712073, y: 0.00019181275, z: -0.00000030969818, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightHandIndex1
+      parentName: BaseballCap:RightHand
+      position: {x: 6.259677e-14, y: 0.00011267902, z: -9.565327e-14}
+      rotation: {x: -0.0000000029187042, y: 0.00035077077, z: -0.000000007768962, w: 0.99999994}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightHandIndex2
+      parentName: BaseballCap:RightHandIndex1
+      position: {x: 9.265633e-13, y: 0.000520375, z: 8.248546e-12}
+      rotation: {x: 0.0018756215, y: 4.2317033e-10, z: 0.0016647928, w: 0.9999969}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightHandIndex3
+      parentName: BaseballCap:RightHandIndex2
+      position: {x: 0.0000024533717, y: 0.0007357582, z: -0.0000027626872}
+      rotation: {x: 0.0099084, y: -0.00001318172, z: 0.005280932, w: 0.999937}
+      scale: {x: 1, y: 1, z: 1}
+    - name: BaseballCap:RightHandIndex4
+      parentName: BaseballCap:RightHandIndex3
+      position: {x: 0.0000050149506, y: 0.00036055973, z: -0.000008503933}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
     armTwist: 0.5
     foreArmTwist: 0.5
     upperLegTwist: 0.5
@@ -92,7 +491,7 @@ ModelImporter:
     armStretch: 0.05
     legStretch: 0.05
     feetSpacing: 0
-    globalScale: 1
+    globalScale: 0.01
     rootMotionBoneName: 
     hasTranslationDoF: 0
     hasExtraRoot: 1
