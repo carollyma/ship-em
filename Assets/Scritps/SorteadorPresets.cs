@@ -1,9 +1,9 @@
-/*using UnityEngine;
+using UnityEngine;
 
 public class SorteadorPresets : MonoBehaviour
 {
     [Header("CONEXAO")]
-    public GerenciadorEntregas1 gerenciadorEntregas;
+    public GerenciadorMapaRun gerenciadorMapa;
 
     [Header("CONFIGURACAO DO SORTEIO")]
     public int totalDePresets = 3;
@@ -15,23 +15,21 @@ public class SorteadorPresets : MonoBehaviour
 
     public void SortearPreset()
     {
-        if (gerenciadorEntregas == null)
+        if (gerenciadorMapa == null)
         {
-            gerenciadorEntregas = GerenciadorEntregas1.Instance;
+            gerenciadorMapa = GerenciadorMapaRun.Instance;
         }
 
-        if (gerenciadorEntregas != null)
+        if (gerenciadorMapa != null)
         {
-            // Sorteia um número entre 1 e 3 (1, 2 ou 3)
             int presetSorteado = Random.Range(1, totalDePresets + 1);
             Debug.Log("Preset sorteado: " + presetSorteado);
 
-            // Chama o GerenciadorEntregas1 usando os seus arquivos Preset_1, Preset_2 e Preset_3
-            gerenciadorEntregas.IniciarRun(presetSorteado);
+            gerenciadorMapa.IniciarRun(presetSorteado);
         }
         else
         {
-            Debug.LogWarning("GerenciadorEntregas1 não encontrado na cena!");
+            Debug.LogWarning("GerenciadorMapaRun não encontrado na cena!");
         }
     }
-}*/
+}

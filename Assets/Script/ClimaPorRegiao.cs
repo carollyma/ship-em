@@ -21,7 +21,7 @@ public class ClimaPorRegiao : MonoBehaviour
     public float intensidadeMaximaChuva = 1000f;
 
     [Header("Configuração da Neve")]
-    public float intensidadeNeve = 350f;
+    public float intensidadeNeve = 1500f;
 
     private bool naCidade;
     private bool naNeve;
@@ -34,19 +34,7 @@ public class ClimaPorRegiao : MonoBehaviour
 
     void Start()
     {
-        if (zonaCidade != null)
-        {
-            Collider colCidade = zonaCidade.GetComponent<Collider>();
-            if (colCidade != null && colCidade.bounds.Contains(transform.position))
-                naCidade = true;
-        }
-
-        if (zonaNeve != null)
-        {
-            Collider colNeve = zonaNeve.GetComponent<Collider>();
-            if (colNeve != null && colNeve.bounds.Contains(transform.position))
-                naNeve = true;
-        }
+        AtualizarZonasPorPosicao();
 
         if (cicloDiaNoite != null)
             estavaDeNoite = cicloDiaNoite.EstaDeNoite;
@@ -79,6 +67,8 @@ public class ClimaPorRegiao : MonoBehaviour
 
     void Update()
     {
+        AtualizarZonasPorPosicao();
+
         if (cicloDiaNoite != null)
         {
             bool noiteAgora = cicloDiaNoite.EstaDeNoite;
@@ -108,18 +98,41 @@ public class ClimaPorRegiao : MonoBehaviour
             }
 
             float alvoChuva = chovendoHoje ? intensidadeMaximaChuva : 0f;
-            AtualizarEmissao(efeitoChuva, ref intensidadeChuvaAtual, alvoChuva, intensidadeMaximaChuva);
+            AtualizarEmissao(efeitoChuva, ref intensidadeChuvaAtual, alvoChuva, intensidadeMaximaChuva, 3f);
         }
         else
         {
-            AtualizarEmissao(efeitoChuva, ref intensidadeChuvaAtual, 0f, intensidadeMaximaChuva);
+            AtualizarEmissao(efeitoChuva, ref intensidadeChuvaAtual, 0f, intensidadeMaximaChuva, 3f);
         }
 
         if (naNeve && efeitoNeve != null && !efeitoNeve.isPlaying)
             efeitoNeve.Play();
 
         float alvoNeve = naNeve ? intensidadeNeve : 0f;
-        AtualizarEmissao(efeitoNeve, ref intensidadeNeveAtual, alvoNeve, intensidadeNeve);
+        AtualizarEmissao(efeitoNeve, ref intensidadeNeveAtual, alvoNeve, intensidadeNeve, 0.5f);
+    }
+
+    void LateUpdate()
+    {
+        if (efeitoNeve != null)
+            efeitoNeve.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
+    }
+
+    void AtualizarZonasPorPosicao()
+    {
+        if (zonaCidade != null)
+        {
+            Collider colCidade = zonaCidade.GetComponent<Collider>();
+            if (colCidade != null)
+                naCidade = colCidade.bounds.Contains(transform.position);
+        }
+
+        if (zonaNeve != null)
+        {
+            Collider colNeve = zonaNeve.GetComponent<Collider>();
+            if (colNeve != null)
+                naNeve = colNeve.bounds.Contains(transform.position);
+        }
     }
 
     void VerificarSeChoveHoje()
@@ -141,30 +154,13 @@ public class ClimaPorRegiao : MonoBehaviour
         }
     }
 
-    void AtualizarEmissao(ParticleSystem sistema, ref float valorAtual, float alvo, float maximo)
+    void AtualizarEmissao(ParticleSystem sistema, ref float valorAtual, float alvo, float maximo, float tempoTransicao)
     {
         if (sistema == null) return;
 
-        valorAtual = Mathf.MoveTowards(valorAtual, alvo, (maximo / 3f) * Time.deltaTime);
+        float velocidade = maximo / Mathf.Max(0.1f, tempoTransicao);
+        valorAtual = Mathf.MoveTowards(valorAtual, alvo, velocidade * Time.deltaTime);
         var emissao = sistema.emission;
         emissao.rateOverTime = valorAtual;
-    }
-
-    private void OnTriggerEnter(Collider other)
-    {
-        if (zonaCidade != null && (other.gameObject == zonaCidade || other.transform.IsChildOf(zonaCidade.transform)))
-            naCidade = true;
-
-        if (zonaNeve != null && (other.gameObject == zonaNeve || other.transform.IsChildOf(zonaNeve.transform)))
-            naNeve = true;
-    }
-
-    private void OnTriggerExit(Collider other)
-    {
-        if (zonaCidade != null && (other.gameObject == zonaCidade || other.transform.IsChildOf(zonaCidade.transform)))
-            naCidade = false;
-
-        if (zonaNeve != null && (other.gameObject == zonaNeve || other.transform.IsChildOf(zonaNeve.transform)))
-            naNeve = false;
     }
 }
